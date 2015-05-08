@@ -8,7 +8,7 @@ As a development team, we should endeavor to factor out all common concerns into
 All BAIP projects are hosted on [GitHub](https://github.com/loum)
 
 ### Cloning a Repo
-The BAIP-Parser UI project is a top-level repo (a repo that actually provides project-specific functionality).  BAIP-Parser UI relies on other repos (dependency chain) that can also be cloned and modified as per these steps.  For example, BAIP-Parser UI requires [logga](https://github.com/loum/logga), [filer](https://github.com/loum/filer) and [configa](https://github.com/loum/configa).
+The BAIP-Parser UI project is a top-level repo (a repo that actually provides project-specific functionality).  BAIP-Parser UI relies on other repos (dependency chain) that can also be cloned and modified as per these steps.  For example, BAIP-Parser UI requires [logga](https://github.com/loum/logga), [filer](https://github.com/loum/filer), [configa](https://github.com/loum/configa) and [daemoniser](https://github.com/loum/daemoniser).
 
 To clone the BAIP-Parser UI repo to your Linux development environment, on the command line enter:
 
